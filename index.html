@@ -3,24 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Todo List - Eka Indri</title>
 
     <!--CSS External File-->
     <link rel="stylesheet" href="css\style.css">
+
+    <!--Tailwind CSS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body>
+<body class="bg-yellow-100 p-6 grid gap-4">
     <!--Header Section-->
-    <header></header>
+    <header>
+        <h1 class="text-3xl font-bold">My Todo List</h1>
+
+    </header>
 
     <!--Main Section-->
-    <main></main>
+    <main>
+        <section class="todo-app my-4">
+            <input type="text" class="border rounded" id="todo-input" placeholder="Add a new task....">
+            <input type="date" class="border rounded" id="todo-date" placeholder="Select due date">
+            <button class="bg-blue-500 text-white border rounded p-2" onclick="addTask();">Add</button>
+        </section>
+
+        <!--Action Buttton-->
+        <section class="flex justify-between my-4">
+            <button class="bg-gray-500 text-white rounded p-2" onclick="filterTasks()">Filter</button>
+            <button class="bg-red-500 text-white rounded p-2" onclick="deleteAllTasks();">Delete all tasks</button>
+        </section>
+
+        <section>
+            <h2 class="text-2xl">List of Tasks</h2>
+            <ul id="task-list">
+                
+
+            </ul>
+        </section>
+    </main>
 
     <!--Footer Section-->
-    <footer></footer>
+    <footer>
+        <p class="text-sm">&copy; 2025 Eka Indri Novia. Todo List App </p>
+    </footer>
 
 
-        <h1>Welcome to My Website</h1>
+        
     <!--JavaScript External File-->
     <script src="js\script.js"></script>
 </body>
